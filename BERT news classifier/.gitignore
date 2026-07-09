@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Downloaded wheels & package reports
+wheels/
+pip_report.json
+
+# Model outputs & checkpoints
+outputs/
+checkpoint-*/
+
+# Python bytecode & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Hugging Face cache (if stored inside workspace)
+.cache/
+
+# OS specific files
+.DS_Store
+Thumbs.db
