@@ -57,6 +57,10 @@ Prints:
 
 ### 4. Launch the Gradio demo
 
+You can access the live 24/7 web application hosted on Hugging Face Spaces here:
+👉 **[Live Demo on Hugging Face Spaces](https://huggingface.co/spaces/Umerkhalil/BERT_news_Classifier)**
+
+To run it locally:
 ```bash
 python app.py
 ```
