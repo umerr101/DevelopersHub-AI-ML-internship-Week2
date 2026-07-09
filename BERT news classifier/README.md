@@ -1,3 +1,14 @@
+---
+title: BERT News Classifier
+emoji: 📰
+colorFrom: indigo
+colorTo: violet
+sdk: gradio
+sdk_version: 4.26.0
+app_file: app.py
+pinned: false
+---
+
 # 📰 BERT News Topic Classifier
 
 Fine-tunes **bert-base-uncased** on the [AG News dataset](https://huggingface.co/datasets/ag_news) to classify news headlines into 4 topic categories, then deploys a live demo with **Gradio**.
