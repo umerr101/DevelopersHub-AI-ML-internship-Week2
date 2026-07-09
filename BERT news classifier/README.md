@@ -2,7 +2,7 @@
 title: BERT News Classifier
 emoji: 📰
 colorFrom: indigo
-colorTo: violet
+colorTo: purple
 sdk: gradio
 sdk_version: 4.26.0
 app_file: app.py
